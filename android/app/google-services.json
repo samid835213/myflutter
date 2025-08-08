@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "866361264736",
+    "project_id": "gallery-4b982",
+    "storage_bucket": "gallery-4b982.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866361264736:android:ab6c33b9d2fcdd7f5a5105",
+        "android_client_info": {
+          "package_name": "com.secure.gallery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866361264736-e8jufh608bkdjs1ig12enjr7ji7sgit9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNDqw470tjRRLRSjjRFKr6LOuwSaZ5w68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866361264736-e8jufh608bkdjs1ig12enjr7ji7sgit9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
